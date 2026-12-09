@@ -1,0 +1,14 @@
+{
+  "cuts": [
+    {"from_line": 88, "to_line": 95, "kind": "fumbling", "tier": "safe",
+     "why": "screen share trouble before the demo", "first_words": "can you see my",
+     "approved": true, "skeptic": "only audio and sharing back and forth, the join reads fine"},
+    {"from": 1204.5, "to": 1251.0, "kind": "dead-air", "tier": "tighter",
+     "why": "waiting for the page to generate", "first_words": "(silence)",
+     "approved": true, "skeptic": "the result and the comment on it are kept after the cut"},
+    {"from_line": 450, "to_line": 470, "kind": "tangent", "tier": "tightest",
+     "why": "story about a past client", "first_words": "so this reminds me",
+     "approved": false, "skeptic": "the story ends with the tip the next step depends on"}
+  ],
+  "hand": []
+}

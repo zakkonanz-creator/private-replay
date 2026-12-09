@@ -1,0 +1,10 @@
+{
+  "links": [
+    {"url": "https://example.com/setup-guide", "label": "Setup guide for today's build (sign in first)"},
+    {"url": "https://example.com/templates?set=forms", "label": "The form templates we used"}
+  ],
+  "questions": [
+    {"q": "Do I need a paid plan for this?", "a": "No. Everything shown today works on the free plan.", "refs": ["C4", "C6"]},
+    {"q": "What if the reply never sends?", "a": "Check that the form is published, then send a test from a new browser window.", "refs": ["C12", "T301", "T302"]}
+  ]
+}

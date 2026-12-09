@@ -1,0 +1,8 @@
+{
+  "name": "private-replay",
+  "version": "1.0.0",
+  "description": "Turn a recorded group call (Zoom or any MP4) into a replay that's safe to share: attendees' faces blurred while hosts stay sharp, attendee names muted on the spoken word, emails, phones and keys on shared screens blurred in small boxes, dead air trimmed, plus chapters and an FAQ from the call chat. Runs locally. Claude makes the judgment calls, scripts do the video work and check every decision.",
+  "author": { "name": "Zak Konanz" },
+  "license": "MIT",
+  "keywords": ["zoom", "recording", "replay", "privacy", "blur", "redaction", "video", "chapters", "ffmpeg", "whisper"]
+}

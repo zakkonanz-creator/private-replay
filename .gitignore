@@ -1,0 +1,15 @@
+# work folders and call data: never commit these
+work/
+replays/
+*.mp4
+*.mov
+*.m4a
+*.wav
+*.vtt
+chat.txt
+!skills/private-replay/examples/chat.txt
+blurqa/
+qa-crops/
+__pycache__/
+*.pyc
+.DS_Store

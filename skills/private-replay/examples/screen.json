@@ -1,0 +1,4 @@
+{"flags": [
+  {"ids": [41], "text": "docs.example.test/share/Ab12Cd34?sk=Zx81kLmQ2", "why": "share link with a secret key"},
+  {"ids": [203, 204], "text": "Bright Bakery", "why": "attendee's business on the host's inbox (private screen)"}
+]}

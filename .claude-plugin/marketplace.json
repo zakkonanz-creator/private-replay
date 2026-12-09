@@ -1,0 +1,12 @@
+{
+  "name": "private-replay",
+  "description": "Privacy-safe replays of recorded group calls, for Claude Code.",
+  "owner": { "name": "Zak Konanz" },
+  "plugins": [
+    {
+      "name": "private-replay",
+      "source": "./",
+      "description": "Recorded call in, shareable replay out: attendee faces blurred, names muted, screen secrets boxed, dead air trimmed, chapters and a chat FAQ. Local only, nothing is posted."
+    }
+  ]
+}

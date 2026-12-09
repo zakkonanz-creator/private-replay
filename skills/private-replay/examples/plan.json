@@ -1,0 +1,21 @@
+{
+  "start_line": 4,
+  "end_line": 612,
+  "mutes": [
+    {"line": 57, "words": "Sam", "kind": "name", "what": "attendee greeted by name"},
+    {"line": 140, "words": "Casey Van Doren", "kind": "name", "what": "attendee called on"},
+    {"line": 230, "words": "Bright Bakery", "kind": "business", "what": "attendee's business named"},
+    {"line": 231, "words": "40 grand a month", "kind": "money", "what": "attendee's revenue"},
+    {"line": 388, "words": "sam at bright bakery dot test", "kind": "contact", "what": "email read out"}
+  ],
+  "attendee_shares": [
+    {"from_line": 300, "to_line": 341, "who": "an attendee showing their own account"}
+  ],
+  "private_screens": [
+    {"from": "41:10", "to": "42:05", "what": "host opened their real inbox", "blur": "boxes"}
+  ],
+  "screen_flags": ["Bright Bakery"],
+  "hold": false,
+  "hold_reason": "",
+  "notes": "Q&A runs from line 520 to the end and stays in."
+}

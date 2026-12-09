@@ -1,0 +1,5 @@
+00:02:11	Sam Attendee:	hi all!
+00:04:30	Alex Host:	Setup guide for today: https://example.com/setup-guide
+00:05:02	Riley Guest:	Do we need the paid plan for this?
+00:05:40	Alex Host:	Nope, all free plan today
+00:21:15	Jordan Rivera:	Templates: https://example.com/templates?set=forms
